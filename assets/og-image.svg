@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="glow" cx="85%" cy="0%" r="70%">
+      <stop offset="0" stop-color="#3ee08f" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#3ee08f" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#0a0c0f"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <rect x="88" y="185" width="200" height="200" rx="36" fill="#11151a" stroke="#26303a" stroke-width="2"/>
+  <path d="M116 243v-30h30" fill="none" stroke="#3ee08f" stroke-width="4" stroke-linecap="round"/>
+  <path d="M260 327v30h-30" fill="none" stroke="#3ee08f" stroke-width="4" stroke-linecap="round"/>
+  <text x="188" y="313" text-anchor="middle" font-family="Space Grotesk, Arial, Helvetica, sans-serif" font-weight="700" font-size="82" letter-spacing="-3" fill="#e8edf2">L<tspan fill="#3ee08f">B</tspan></text>
+  <text x="340" y="268" font-family="Space Grotesk, Arial, Helvetica, sans-serif" font-weight="700" font-size="76" letter-spacing="-2" fill="#e8edf2">Lucas Barbosa</text>
+  <text x="342" y="326" font-family="Space Grotesk, Arial, Helvetica, sans-serif" font-weight="500" font-size="32" fill="#a3afbb">Desenvolvedor Back-end Java</text>
+  <text x="342" y="372" font-family="Space Grotesk, Arial, Helvetica, sans-serif" font-weight="500" font-size="32" fill="#a3afbb">Co-fundador e CTO da <tspan fill="#3ee08f">ASCEN</tspan></text>
+  <rect x="88" y="520" width="56" height="4" fill="#3ee08f"/>
+  <text x="160" y="530" font-family="Inter, Arial, Helvetica, sans-serif" font-weight="500" font-size="24" fill="#a3afbb">lucasbsilva-dev.github.io</text>
+</svg>
